@@ -2,6 +2,7 @@ class Solution {
     public boolean checkSubarraySum(int[] nums, int k) {
         HashMap<Integer,Integer> map=new HashMap<>();
         int prefix=0;
+        p
         for(int i=0;i<nums.length;i++)
         {
             prefix+=nums[i];
