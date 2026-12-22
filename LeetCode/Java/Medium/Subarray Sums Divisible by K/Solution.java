@@ -7,7 +7,7 @@ class Solution {
         for(int i=0;i<nums.length;i++)
         {
             prefix+=nums[i];
-            int remainder=prefix%k;
+            int remainder=(((prefix%k)+k)%k);
             count+=map.getOrDefault(remainder,0);
             map.put(remainder,map.getOrDefault(remainder,0)+1);
         }
