@@ -8,8 +8,8 @@
 Array, Design, Matrix, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 93 ms
+- **Memory:** 143.3 MB
 
 ---
 
