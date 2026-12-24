@@ -9,8 +9,9 @@ class Solution {
             int extendmin=currentmin*nums[i];
             int extendmax=currentmax*nums[i];
             int restart=nums[i];
-            currentmin=Math.min(extendmin,restart);
-            currentmax=Math.max(extendmax,restart);
+            int temp=currentmin;
+            currentmin=Math.min(Math.min(extendmin,currentmax*nums[i]),restart);
+            currentmax=Math.max(Math.max(extendmax,temp*nums[i]),restart);
             minproduct=Math.min(currentmin,minproduct);
             maxproduct=Math.max(currentmax,maxproduct);
         }
