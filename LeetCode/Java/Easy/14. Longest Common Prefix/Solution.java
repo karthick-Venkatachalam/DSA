@@ -1,6 +1,10 @@
 class Solution {
     public String longestCommonPrefix(String[] strs) {
         String ans="";
+        if(strs.length==1)
+        {
+            return  strs[0];//first string\\ strs---return it is array of string  ||different data type return is string not an array
+        }
         for(int i=0;i<strs[0].length();i++)//Trasevering the first string upto end 
         {
             char ch=strs[0].charAt(i);//stroing the charcter
