@@ -9,7 +9,7 @@ class Solution {
             int right = nums.length - 1;
             while (left < right) {
                 sum = num + nums[right] + nums[left];
-                System.out.print(num + " " + nums[right] + " " + nums[left]);
+               // System.out.print(num + " " + nums[right] + " " + nums[left]);
                 if (sum < target) {
                     left++;
                 }
