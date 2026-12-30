@@ -8,7 +8,7 @@ class Solution {
         HashMap<Integer,Integer> map=new HashMap<>();
         for(int i=0;i<ans.length();i++)
         {
-            map.put((int)ans.charAt(i)-'0',map.getOrDefault(ans.charAt(i),0)+1);
+            map.put((int)ans.charAt(i)-'0',map.getOrDefault(ans.charAt(i)-'0',0)+1);
         }
         System.out.println(map);
         int count=0;
@@ -16,8 +16,11 @@ class Solution {
         {
             if(map.containsKey(i))
             {
+            if(map.get(i)==1)
+            {
                 count++;
             }
+        }
         }
       return count==9;
     }

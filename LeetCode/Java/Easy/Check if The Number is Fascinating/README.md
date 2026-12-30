@@ -1,6 +1,6 @@
 # 📝 Check if The Number is Fascinating (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/check-if-the-number-is-fascinating/)
+🔗 [Problem Link](https://leetcode.com/problems/check-if-the-number-is-fascinating)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
