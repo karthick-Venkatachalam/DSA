@@ -1,6 +1,6 @@
 # 📝 Compare Strings by Frequency of the Smallest Character (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character)
+🔗 [Problem Link](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
