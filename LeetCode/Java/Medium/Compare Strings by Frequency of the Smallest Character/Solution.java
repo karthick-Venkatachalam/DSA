@@ -3,22 +3,16 @@ class Solution {
         int[] ans=new int[queries.length];
         int count=0;
         int index=0;
-        for(int i=0;i<queries.length;i++)
+        int[] freqcount=new int[queries.length];
+        freqcount[0]=frequency(words[0]);
+        for(int i=1;i<words.length();i++)
         {
-            count=0;
-            for(String temp:words)
-            {
-             if(frequency(queries[i])<frequency(temp))
-             {
-                System.out.println(frequency(queries[i]));
-                System.out.println(frequency(temp));
-               count++;
-             }
-            }
-            ans[index++]=count;
+           freqcount[i]=frequency(words[i]);
         }
-        return ans;
-    }
+        Arrays.sort(freqcount);
+        int low=1;
+        int high=
+       
     static int frequency(String words)
     {
         HashMap<Character,Integer> map=new HashMap<>();
