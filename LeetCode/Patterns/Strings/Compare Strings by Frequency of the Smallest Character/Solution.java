@@ -12,6 +12,7 @@ class Solution {
         Arrays.sort(freqcount);
         int low=1;
         int high=freqcount.length;
+        
         while(low<=high)
         {
             int mid=low+(high-low)/2;
